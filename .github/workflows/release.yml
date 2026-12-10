@@ -73,23 +73,9 @@ jobs:
       fail-fast: false
       matrix:
         include:
-          - label: macos-arm64
-            os: macos-26
+          - label: macos-Intel
+            os: macos-26-intel
             formats: dmg
-          - label: windows-x86_64
-            os: windows-latest
-            formats: nsis
-          - label: windows-arm64
-            os: windows-11-arm
-            formats: nsis
-          - label: linux-x86_64
-            os: ubuntu-22.04
-            formats: appimage,deb,pacman
-            update_info: gh-releases-zsync|popovpsk|pawse|latest|pawse_*_x86_64.AppImage.zsync
-          - label: linux-arm64
-            os: ubuntu-22.04-arm
-            formats: appimage,deb,pacman
-            update_info: gh-releases-zsync|popovpsk|pawse|latest|pawse_*_aarch64.AppImage.zsync
     steps:
       - uses: actions/checkout@fbc6f3992d24b796d5a048ff273f7fcc4a7b6c09 # v5
 
